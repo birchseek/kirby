@@ -1,0 +1,45 @@
+{
+	"name": "birchseek/kirby-birchseek",
+	"description": "Saves articles from BirchSeek as Kirby pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
+	"type": "kirby-plugin",
+	"version": "1.0.0",
+	"license": "MIT",
+	"homepage": "https://birchseek.com",
+	"keywords": ["kirby", "kirby-cms", "kirby-plugin", "seo", "blog", "webhook"],
+	"authors": [
+		{ "name": "BirchSeek", "email": "contact@birchseek.com", "homepage": "https://birchseek.com" }
+	],
+	"support": {
+		"email": "contact@birchseek.com",
+		"issues": "https://github.com/birchseek/kirby/issues",
+		"source": "https://github.com/birchseek/kirby"
+	},
+	"require": {
+		"php": ">=8.2",
+		"ext-dom": "*",
+		"getkirby/composer-installer": "^1.2"
+	},
+	"require-dev": {
+		"friendsofphp/php-cs-fixer": "^3.75",
+		"getkirby/cms": "^5.6 || ^6.0",
+		"phpstan/phpstan": "^2.1",
+		"phpunit/phpunit": "^11.5 || ^12.5"
+	},
+	"autoload-dev": {
+		"psr-4": { "BirchSeek\\Kirby\\": "src/", "BirchSeek\\Kirby\\Tests\\": "tests/" }
+	},
+	"scripts": {
+		"test": "phpunit",
+		"analyse": "phpstan analyse",
+		"lint": "php-cs-fixer check --diff"
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"allow-plugins": { "getkirby/composer-installer": true }
+	},
+	"extra": {
+		"installer-name": "birchseek",
+		"kirby-cms-path": false,
+		"kirby": { "compatible": "^5.0 || ^6.0" }
+	}
+}
