@@ -59,8 +59,8 @@ node tools/deliver.mjs --url https://YOUR-SITE/birchseek/deliver --secret whsec_
 
 ## Package
 
-Packagist and GitHub build the package from the tag. To build the ZIP file `dist/birchseek-1.0.0.zip` yourself:
+Packagist and GitHub build the package from the tag. To build the ZIP file `dist/birchseek-1.0.1.zip` yourself:
 
 ```sh
-mkdir -p dist && git archive --format=zip --prefix=birchseek/ --output=dist/birchseek-1.0.0.zip 1.0.0
+mkdir -p dist && git archive --format=zip --prefix=birchseek/ --output=dist/birchseek-1.0.1.zip 1.0.1
 ```

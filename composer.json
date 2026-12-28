@@ -2,7 +2,7 @@
 	"name": "birchseek/kirby-birchseek",
 	"description": "Saves articles from BirchSeek as Kirby pages, with images, tags, SEO fields and structured data. Needs a paid BirchSeek plan.",
 	"type": "kirby-plugin",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"license": "MIT",
 	"homepage": "https://birchseek.com",
 	"keywords": ["kirby", "kirby-cms", "kirby-plugin", "seo", "blog", "webhook"],

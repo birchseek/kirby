@@ -13,7 +13,7 @@ Kirby 5 and 6, PHP 8.2 or later. Your site must use https.
 composer require birchseek/kirby-birchseek
 ```
 
-Or download the [ZIP file](https://github.com/birchseek/kirby/archive/refs/tags/1.0.0.zip) and put its content
+Or download the [ZIP file](https://github.com/birchseek/kirby/archive/refs/tags/1.0.1.zip) and put its content
 in `site/plugins/birchseek`.
 
 1. In the Panel, click **BirchSeek** in the menu and copy the endpoint URL. Only admins see this entry.
@@ -35,6 +35,9 @@ The plugin uses the fields that the blueprint of your template has. It finds the
 | Publish date | `date`, `published`, `publishedAt` | date |
 | SEO title | `metaTitle`, `seoTitle`, `meta_title`, `seo_title` | text, textarea |
 | SEO description | `metaDescription`, `seoDescription`, `meta_description`, `seo_description` | text, textarea |
+
+The text from BirchSeek starts with the title as an h1. The plugin takes this heading out, because the
+page already has the title. It keeps a different h1.
 
 To use another field, type its name under **Fields**. Only the field for the text is necessary.
 

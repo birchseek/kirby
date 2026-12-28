@@ -12,7 +12,7 @@ use BirchSeek\Kirby\Settings\SetupError;
  */
 final class Receiver
 {
-	private const NAME = 'kirby/1.0.0';
+	private const NAME = 'kirby/1.0.1';
 
 	public function __construct(
 		private readonly Settings $settings,
